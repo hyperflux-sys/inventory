@@ -556,6 +556,7 @@ macro_rules! __do_submit {
         target_os = "redox",
         target_os = "vxworks",
         target_os = "none",
+        target_os = "fluxos",
     )
 ))]
 #[doc(hidden)]
@@ -642,6 +643,7 @@ macro_rules! __do_submit_ctor {
     target_os = "redox",
     target_os = "vxworks",
     target_os = "none",
+    target_os = "fluxos",
     target_family = "wasm",
     target_os = "macos",
     target_os = "ios",

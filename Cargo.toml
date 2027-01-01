@@ -29,4 +29,4 @@ rustdoc-args = [
 ]
 
 [lints.rust]
-unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("qnx"))'] }
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("fluxos", "qnx"))'] }
